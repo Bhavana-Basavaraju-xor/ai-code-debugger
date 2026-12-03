@@ -1,0 +1,9 @@
+{
+  "name": "ai-code-debugger",
+  "version": "1.0.0",
+  "description": "AI-powered code debugging using GitHub MCP",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
